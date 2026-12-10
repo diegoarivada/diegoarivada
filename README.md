@@ -1,26 +1,43 @@
-# Hi, I'm Diego Rivada 👋
+<a href="https://diegoarivada.dev"><img src="assets/banner.svg" width="100%" alt="Hi, I'm Diego Rivada. Product Security Engineer II and Backup Team Lead at The Boeing Company, Seattle, WA. I secure commercial aircraft systems and build small, free apps I want to exist."></a>
+
+<p align="center">
+  <a href="https://diegoarivada.dev"><img src="assets/btn-website.svg" height="44" alt="Website: diegoarivada.dev"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/diego-rivada/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.youtube.com/@diegoarivada"><img src="assets/btn-youtube.svg" height="44" alt="YouTube"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg">
+  <img src="assets/h-about-light.svg" width="100%" alt="About: What I do">
+</picture>
 
 **Product Security Engineer II & Backup Team Lead at The Boeing Company** · Seattle, WA
 
 I secure commercial aircraft systems: leading security assessments, vulnerability management, and airline customer support to meet FAA and EASA airworthiness and cybersecurity requirements. I'm also pursuing an M.S. in Systems Architecting and Engineering at USC. Outside work I build small, free apps I want to exist and run a homelab that hosts my own AI tools.
 
-- 🛡️ 3+ years in aircraft product security and embedded systems security
-- 👥 Backup Team Lead: help prioritize and coordinate the team, step in when the lead is away, and mentor new engineers
-- 🎓 M.S. Systems Architecting & Engineering, USC (expected Dec 2028) · B.S. Computer Engineering (Cybersecurity), FIU
-- 🤖 Building AI tools that run on my own hardware, and exploring how AI can power smarter security tooling
+<img src="assets/i-shield.svg" width="22" height="22" align="top" alt=""> &nbsp;3+ years in aircraft product security and embedded systems security<br>
+<img src="assets/i-branch.svg" width="22" height="22" align="top" alt=""> &nbsp;Backup Team Lead: help prioritize and coordinate the team, step in when the lead is away, and mentor new engineers<br>
+<img src="assets/i-grad.svg" width="22" height="22" align="top" alt=""> &nbsp;M.S. Systems Architecting & Engineering, USC (expected Dec 2028) · B.S. Computer Engineering (Cybersecurity), FIU<br>
+<img src="assets/i-cpu.svg" width="22" height="22" align="top" alt=""> &nbsp;Building AI tools that run on my own hardware, and exploring how AI can power smarter security tooling
 
-### 🚀 Shipped
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-shipped-dark.svg">
+  <img src="assets/h-shipped-light.svg" width="100%" alt="Shipped: Things I've built">
+</picture>
 
-| Project | What it is |
-| --- | --- |
-| [EarDeck](https://github.com/diegoarivada/eardeck) | Free, lightweight AirPods app for Windows: battery, one-click connect and easy pairing. Rust + Tauri. [Get it on the Microsoft Store](https://apps.microsoft.com/detail/9PDFKDK74B6R) |
-| [UpdateAll](https://apps.microsoft.com/detail/9NJ2N5J1Q4DP) | Keep the apps on your Windows PC up to date in one click. Python. On the Microsoft Store |
-| [Local Video Studio](https://github.com/diegoarivada/local-video-studio) | Topic in, narrated YouTube video draft out: script, voice, stock footage, captions, chapters and thumbnail, all local and free |
-| UltroBot | My self-hosted AI agent platform: Discord bot, web dashboard and video pipeline running on my homelab |
-| [diegoarivada.dev](https://diegoarivada.dev) | My portfolio site. Plain HTML/CSS/JS with a strict CSP and a live homelab status feed ([source](https://github.com/diegoarivada/diegoarivada.github.io)) |
+<p>
+  <a href="https://apps.microsoft.com/detail/9PDFKDK74B6R"><img src="assets/card-eardeck.svg" width="49%" alt="EarDeck: free, lightweight AirPods app for Windows with battery, one-click connect and easy pairing. Rust and Tauri. Get it on the Microsoft Store."></a>
+  <a href="https://apps.microsoft.com/detail/9NJ2N5J1Q4DP"><img src="assets/card-updateall.svg" width="49%" alt="UpdateAll: keep the apps on your Windows PC up to date in one click. Python. Get it on the Microsoft Store."></a>
+  <a href="https://github.com/diegoarivada/local-video-studio"><img src="assets/card-local-video-studio.svg" width="49%" alt="Local Video Studio: topic in, narrated YouTube video draft out, with script, voice, stock footage, captions, chapters and thumbnail, all local and free."></a>
+  <img src="assets/card-ultrobot.svg" width="49%" alt="UltroBot: my self-hosted AI agent platform with a Discord bot, web dashboard and video pipeline running on my homelab. Private project.">
+  <a href="https://diegoarivada.dev"><img src="assets/card-site.svg" width="98.6%" alt="diegoarivada.dev: my portfolio site. Plain HTML, CSS and JS with a strict CSP and a live homelab status feed."></a>
+</p>
+
+EarDeck source: [diegoarivada/eardeck](https://github.com/diegoarivada/eardeck) · Site source: [diegoarivada/diegoarivada.github.io](https://github.com/diegoarivada/diegoarivada.github.io)
 
 <details>
-<summary>Earlier work</summary>
+<summary><b>Earlier work</b></summary>
+<br>
 
 | Project | What it is |
 | --- | --- |
@@ -30,15 +47,11 @@ I secure commercial aircraft systems: leading security assessments, vulnerabilit
 
 </details>
 
-### 🧰 Toolbox
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-toolbox-dark.svg">
+  <img src="assets/h-toolbox-light.svg" width="100%" alt="Toolbox: What I work with">
+</picture>
 
-**Security:** Vulnerability Assessment & Management · Penetration Testing · Threat Analysis · Log Analysis · Digital Forensics · Reverse Engineering · PKI / SSL/TLS<br>
-**Tools:** Nessus · Nmap · Wireshark · Kali Linux · Docker<br>
-**Languages:** Python · Rust · JavaScript · C · C++<br>
-**Building with:** Tauri · Cloudflare Workers · GitHub Actions · Ollama<br>
-**Homelab:** Proxmox · TrueNAS · Home Assistant · UniFi · Tailscale<br>
-**Standards:** DO-326B · DO-356B · DO-178 · FAA / EASA continued airworthiness
+<img src="assets/toolbox.svg" width="100%" alt="Security: Vulnerability Assessment and Management, Penetration Testing, Threat Analysis, Log Analysis, Digital Forensics, Reverse Engineering, PKI and SSL/TLS. Tools: Nessus, Nmap, Wireshark, Kali Linux, Docker. Languages: Python, Rust, JavaScript, C, C++. Building with: Tauri, Cloudflare Workers, GitHub Actions, Ollama. Homelab: Proxmox, TrueNAS, Home Assistant, UniFi, Tailscale. Standards: DO-326B, DO-356B, DO-178, FAA and EASA continued airworthiness.">
 
-### 📫 Connect
-
-[Website](https://diegoarivada.dev) · [LinkedIn](https://www.linkedin.com/in/diego-rivada/) · [YouTube](https://www.youtube.com/@diegoarivada)
+<sub>Art in this README is generated by <a href="tools/build_svgs.py">tools/build_svgs.py</a>. Font: Rubik (SIL OFL). Icons: Lucide style (ISC).</sub>
