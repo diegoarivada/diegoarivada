@@ -165,7 +165,7 @@ def button(name, label, icon_name, fill):
 # ---------------------------------------------------------------- cards ---
 
 def card(slug, title, meta, desc, link, accent):
-    W, H = 620, 230
+    W, H = 620, 244
     for mode, t in THEMES.items():
         b = [f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" fill="{t["bg"]}" '
              f'stroke="{t["border"]}"/>',
@@ -173,9 +173,9 @@ def card(slug, title, meta, desc, link, accent):
              text(64, 68, title, 28, 600, t["text"], -.3)]
         for i, line in enumerate(wrap(desc, 19, 400, W - 80)[:3]):
             b.append(text(36, 112 + i * 28, line, 19, 400, t["muted"]))
-        b.append(text(36, H - 34, meta, 16, 400, t["muted"]))
+        b.append(text(36, H - 30, meta, 16, 400, t["muted"]))
         if link:
-            b.append(text(W - 36, H - 34, link, 16, 500, t["link"], anchor="end"))
+            b.append(text(W - 36, H - 30, link, 16, 500, t["link"], anchor="end"))
         svg(f"card-{slug}-{mode}.svg", W, H, f"{title}: {desc}", "".join(b))
 
 # -------------------------------------------------------------- toolbox ---
