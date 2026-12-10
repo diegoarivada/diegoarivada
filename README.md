@@ -30,7 +30,7 @@ I secure commercial aircraft systems: leading security assessments, vulnerabilit
   <a href="https://apps.microsoft.com/detail/9NJ2N5J1Q4DP"><img src="assets/card-updateall.svg" width="49%" alt="UpdateAll: keep the apps on your Windows PC up to date in one click. Python. Get it on the Microsoft Store."></a>
   <a href="https://github.com/diegoarivada/local-video-studio"><img src="assets/card-local-video-studio.svg" width="49%" alt="Local Video Studio: topic in, narrated YouTube video draft out, with script, voice, stock footage, captions, chapters and thumbnail, all local and free."></a>
   <img src="assets/card-ultrobot.svg" width="49%" alt="UltroBot: my self-hosted AI agent platform with a Discord bot, web dashboard and video pipeline running on my homelab. Private project.">
-  <a href="https://diegoarivada.dev"><img src="assets/card-site.svg" width="98.6%" alt="diegoarivada.dev: my portfolio site. Plain HTML, CSS and JS with a strict CSP and a live homelab status feed."></a>
+  <a href="https://diegoarivada.dev"><img src="assets/card-site.svg" width="100%" alt="diegoarivada.dev: my portfolio site. Plain HTML, CSS and JS with a strict CSP and a live homelab status feed."></a>
 </p>
 
 EarDeck source: [diegoarivada/eardeck](https://github.com/diegoarivada/eardeck) · Site source: [diegoarivada/diegoarivada.github.io](https://github.com/diegoarivada/diegoarivada.github.io)
