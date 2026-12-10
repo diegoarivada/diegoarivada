@@ -36,7 +36,7 @@ THEMES = {
 # ---------------------------------------------------------------- font ---
 
 def _font_b64():
-    font = TTFont(FONT)
+    font = TTFont(FONT, recalcTimestamp=False)
     opts = subset.Options()
     opts.flavor = "woff2"
     opts.layout_features = ["*"]
@@ -259,7 +259,7 @@ def main():
     button("btn-linkedin.svg", "LinkedIn", "linkedin", "#1d3557")
     button("btn-youtube.svg", "YouTube", "play", "#1d3557")
     card("eardeck", "EarDeck", "Rust · Tauri",
-         "Free, lightweight AirPods app for Windows: battery, one-click connect and easy "
+         "Lightweight AirPods app for Windows: battery, one-click connect and easy "
          "pairing.", "Microsoft Store", BLUE)
     card("updateall", "UpdateAll", "Python",
          "Keep the apps on your Windows PC up to date in one click.", "Microsoft Store", RED)

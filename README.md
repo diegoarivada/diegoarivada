@@ -16,12 +16,12 @@ I work in aircraft product security, and I'm pursuing an M.S. in Systems Archite
 
 ### Shipped
 
-<a href="https://apps.microsoft.com/detail/9PDFKDK74B6R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-eardeck-dark.svg"><img src="assets/card-eardeck-light.svg" width="49%" alt="EarDeck: free, lightweight AirPods app for Windows with battery, one-click connect and easy pairing. Rust and Tauri. On the Microsoft Store."></picture></a>
+<a href="https://apps.microsoft.com/detail/9PDFKDK74B6R"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-eardeck-dark.svg"><img src="assets/card-eardeck-light.svg" width="49%" alt="EarDeck: lightweight AirPods app for Windows with battery, one-click connect and easy pairing. Rust and Tauri. On the Microsoft Store."></picture></a>
 <a href="https://apps.microsoft.com/detail/9NJ2N5J1Q4DP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-updateall-dark.svg"><img src="assets/card-updateall-light.svg" width="49%" alt="UpdateAll: keep the apps on your Windows PC up to date in one click. Python. On the Microsoft Store."></picture></a>
 <a href="https://github.com/diegoarivada/local-video-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-local-video-studio-dark.svg"><img src="assets/card-local-video-studio-light.svg" width="49%" alt="Local Video Studio: topic in, narrated YouTube video draft out, with script, voice, stock footage, captions, chapters and thumbnail, all local and free. Python, on GitHub."></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ultrobot-dark.svg"><img src="assets/card-ultrobot-light.svg" width="49%" alt="UltroBot: my self-hosted AI agent platform with a Discord bot, web dashboard and video pipeline running on my homelab. Private project."></picture>
 
-Also [diegoarivada.dev](https://diegoarivada.dev), my portfolio site. Plain HTML/CSS/JS with a strict CSP and a live homelab status feed ([source](https://github.com/diegoarivada/diegoarivada.github.io)). EarDeck's code is at [diegoarivada/eardeck](https://github.com/diegoarivada/eardeck).
+Also [diegoarivada.dev](https://diegoarivada.dev), my portfolio site. Plain HTML/CSS/JS with a strict CSP and a live homelab status feed ([source](https://github.com/diegoarivada/diegoarivada.github.io)).
 
 <details>
 <summary>Earlier work</summary>
