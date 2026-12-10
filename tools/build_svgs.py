@@ -103,10 +103,10 @@ BASE_CSS = (
 ) % FONT_B64
 
 
-def svg(name, w, h, title, body):
+def svg(name, w, h, title, body, css=""):
     doc = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
            f'viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">'
-           f'<title>{esc(title)}</title><style>{BASE_CSS}</style>{body}</svg>\n')
+           f'<title>{esc(title)}</title><style>{BASE_CSS}{css}</style>{body}</svg>\n')
     (OUT / name).write_text(doc, encoding="utf-8")
     print(f"  {name:30} {len(doc) / 1024:6.1f} KB")
 
@@ -119,14 +119,41 @@ def text(x, y, s, size, weight=400, fill="#fff", ls=0.0, opacity=1.0, anchor="st
             f'fill="{fill}"{op}{ls_attr}{an}>{esc(s)}</text>')
 
 
-def logo(x, y, size):
+def logo(x, y, size, gid):
     s = size / 64
     return (f'<g transform="translate({x} {y}) scale({s:.4f})">'
-            '<rect width="64" height="64" rx="18" fill="#fff" fill-opacity=".08" '
-            'stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>'
-            '<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" '
+            f'<rect width="64" height="64" rx="18" fill="url(#{gid})"/>'
+            '<g fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" '
             'stroke-linejoin="round"><circle cx="25.5" cy="40" r="10"/><path d="M36 14v36"/>'
-            f'<path d="M36 42c0-8 4.5-12 12-12" stroke="{RED}"/></g></g>')
+            '<path d="M36 42c0-8 4.5-12 12-12"/></g></g>')
+
+
+def animated_logo(cx, cy):
+    """Gradient logo tile that floats, with two slow orbit rings.
+    Motion stops under prefers-reduced-motion."""
+    css = (".fl{animation:fl 6s ease-in-out infinite alternate}"
+           f".sp{{transform-box:view-box;transform-origin:{cx}px {cy}px;"
+           "animation:sp 22s linear infinite}"
+           f".sp2{{transform-box:view-box;transform-origin:{cx}px {cy}px;"
+           "animation:sp 34s linear infinite reverse}"
+           "@keyframes fl{to{transform:translateY(-10px)}}"
+           "@keyframes sp{to{transform:rotate(360deg)}}"
+           "@media (prefers-reduced-motion:reduce){*{animation:none!important}}")
+    defs = ('<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">'
+            f'<stop offset="0" stop-color="{BLUE}"/><stop offset="1" stop-color="{RED}"/>'
+            '</linearGradient><filter id="gl" x="-60%" y="-60%" width="220%" height="220%">'
+            '<feGaussianBlur stdDeviation="30"/></filter>')
+    art = (f'<circle cx="{cx}" cy="{cy}" r="140" fill="none" stroke="#fff" stroke-opacity=".10"/>'
+           f'<g class="sp"><circle cx="{cx}" cy="{cy}" r="140" fill="none" stroke="#fff" '
+           'stroke-opacity=".28" stroke-width="2" stroke-dasharray="2 14" stroke-linecap="round"/>'
+           f'<circle cx="{cx + 140}" cy="{cy}" r="7" fill="#9cc7ff"/></g>'
+           f'<g class="sp2"><circle cx="{cx}" cy="{cy}" r="104" fill="none" stroke="#fff" '
+           f'stroke-opacity=".14"/><circle cx="{cx - 104}" cy="{cy}" r="5" fill="#ffb3ba"/></g>'
+           '<g class="fl">'
+           f'<rect x="{cx - 62}" y="{cy - 46}" width="124" height="124" rx="36" fill="url(#lg)" '
+           'fill-opacity=".7" filter="url(#gl)"/>'
+           + logo(cx - 66, cy - 66, 132, "lg") + '</g>')
+    return defs, art, css
 
 # -------------------------------------------------------------- banner ---
 
@@ -146,12 +173,15 @@ def banner():
             fx += 18
         b.append(text(fx, fy, fact, 17, 500, opacity=.7))
         fx += tw(fact, 17, 500) + 18
-    b.append(logo(W - 64 - 104, 64, 104))
+    defs, art, css = animated_logo(W - 64 - 140, H // 2)
+    b.insert(0, f'<defs>{defs}<clipPath id="bc"><rect width="{W}" height="{H}" rx="16"/>'
+                '</clipPath></defs>')
+    b.append(f'<g clip-path="url(#bc)">{art}</g>')
     b.append(f'<rect x="{x0}" y="62" width="40" height="4" rx="2" fill="{RED}"/>')
     svg("banner.svg", W, H,
         "Diego Rivada. I secure commercial aircraft systems and build small, free apps I "
         "want to exist. Seattle, WA. Product Security Engineer II. "
-        "M.S. at USC, Dec 2028.", "".join(b))
+        "M.S. at USC, Dec 2028.", "".join(b), css)
 
 # ------------------------------------------------------------- buttons ---
 
