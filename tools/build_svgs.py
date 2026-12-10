@@ -36,7 +36,7 @@ THEMES = {
 # ---------------------------------------------------------------- font ---
 
 def _font_b64():
-    font = TTFont(FONT)
+    font = TTFont(FONT, recalcTimestamp=False)
     opts = subset.Options()
     opts.flavor = "woff2"
     opts.layout_features = ["*"]
